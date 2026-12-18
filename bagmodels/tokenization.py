@@ -23,7 +23,7 @@ def tokenize_default(documents: T_Documents) -> T_Tokenizer_Returns:
     tokenized_documents = [None]*len(documents)
     for i, document in enumerate(documents):
         tokenized_documents[i] = (
-            re.sub("\s+", " ", document.strip().lower()).split(' ')
+            re.sub(r"\s+", " ", document.strip().lower()).split(' ')
         )
 
     return (
